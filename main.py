@@ -1,10 +1,9 @@
 import os
-import sys
 
 
 def main():
     input_dir = "/input"
-    input_name = next(name for name in os.listdir(input_dir) if os.path.isfile(os.path.join(input_dir, name)))
+    input_name = os.listdir(input_dir)[0]
     with open(os.path.join(input_dir, input_name), "rb") as f:
         data = f.read()
 
@@ -14,8 +13,7 @@ def main():
     if n == 1:
         answer = 0
     else:
-        edges = [(values[i + 2], values[i], values[i + 1])
-                 for i in range(2, 2 + 3 * m, 3)]
+        edges = list(zip(values[4::3], values[2::3], values[3::3]))
         edges.sort()
         parent = list(range(n))
         size = [1] * n
