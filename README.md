@@ -8,4 +8,4 @@ The solver uses bulk integer parsing, a tuple-weighted Kruskal sort, union-find 
 ![rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/meiqu202601-bit/makefun-mst-blitz/rank.svg)
 ![reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/meiqu202601-bit/makefun-mst-blitz/reward.svg)
 
-Bounty: https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+Bounty: [Minimum Spanning Tree Blitz on make.fun](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
